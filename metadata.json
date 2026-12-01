@@ -1,0 +1,6 @@
+{
+  "name": "แผนที่ 3 มิติ โรงเรียนน้ำโสมพิทยาคม",
+  "description": "เว็บแอปพลิเคชันแผนที่โรงเรียน 3 มิติแบบโต้ตอบได้ สไตล์ Low-Poly สำหรับโรงเรียนน้ำโสมพิทยาคม พร้อมระบบหมุนกล้อง 360 องศา ป้ายชื่ออาคาร และโหมดกลางวัน-กลางคืน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
